@@ -2,6 +2,10 @@
 
 ## [Unreleased]
 
+### Fixed
+
+- A Nix-installed build points `omp update` and the startup update notice at the fork's own update path instead of the upstream flake/rebuild advice.
+
 ## [19.8.4] - 2026-12-19
 
 ### Changed
